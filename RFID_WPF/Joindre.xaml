@@ -1,0 +1,46 @@
+﻿<Window x:Class="RFID_WPF.Joindre"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:RFID_WPF"
+        mc:Ignorable="d"
+        Title="Joindre" Height="450" Width="800" ResizeMode="NoResize" Icon="images/LOGO.ico">
+    <Window.Resources>
+        <Style TargetType="Button">
+            <Style.Resources>
+                <Style TargetType="Border">
+                    <Setter Property="CornerRadius" Value="7"/>
+                </Style>
+            </Style.Resources>
+        </Style>
+        <Style TargetType="ListBox">
+            <Style.Resources>
+                <Style TargetType="Border">
+                    <Setter Property="CornerRadius" Value="7"/>
+                </Style>
+            </Style.Resources>
+        </Style>
+    </Window.Resources>
+    <Grid Loaded="Initialisation" Background="#FFEEEEEE">
+        <ListBox x:Name="ListBoxImage" HorizontalAlignment="Left" Height="161" Margin="57,76,0,0" VerticalAlignment="Top" Width="268" SelectionChanged="Choix_Photo">
+            <ListBox.Effect>
+                <DropShadowEffect Color="#FFB9B9B9"/>
+            </ListBox.Effect>
+        </ListBox>
+        <Image x:Name="PictureBox" HorizontalAlignment="Left" Height="170" Margin="406,183,0,0" VerticalAlignment="Top" Width="257"/>
+        <Label Content="Photos : " HorizontalAlignment="Left" VerticalAlignment="Top" Margin="57,50,0,0" FontFamily="Global Sans Serif"/>
+        <Button x:Name="retour" Content="Retour" HorizontalAlignment="Left" Height="23" Margin="10,10,0,0" VerticalAlignment="Top" Width="75" PreviewStylusButtonDown="retour_Click" Click="retour_Click" FontFamily="Global Sans Serif">
+            <Button.Effect>
+                <DropShadowEffect Color="#FFB9B9B9" Direction="-90"/>
+            </Button.Effect>
+        </Button>
+        <Button x:Name="enregistrer" Content="Valider" HorizontalAlignment="Left" Height="39" Margin="679,366,0,0" VerticalAlignment="Top" Width="96" PreviewStylusButtonDown="enregistrer_Click" Click="enregistrer_Click" FontFamily="Global Sans Serif">
+            <Button.Effect>
+                <DropShadowEffect Color="#FFB9B9B9" Direction="-90"/>
+            </Button.Effect>
+        </Button>
+        <Image HorizontalAlignment="Left" Height="86" Margin="602,0,0,0" VerticalAlignment="Top" Width="192" Source="images/LOGO.png"/>
+
+    </Grid>
+</Window>

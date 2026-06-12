@@ -1,0 +1,81 @@
+﻿<Window x:Class="RFID_WPF.Modifier"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:RFID_WPF"
+        mc:Ignorable="d"
+        Title="Modifier" Height="450" Width="800" ResizeMode="NoResize" Icon="images/LOGO.ico">
+    <Window.Resources>
+        <Style TargetType="TextBox">
+            <Style.Resources>
+                <Style TargetType="Border">
+                    <Setter Property="CornerRadius" Value="7"/>
+                </Style>
+            </Style.Resources>
+        </Style>
+        <Style TargetType="Button">
+            <Style.Resources>
+                <Style TargetType="Border">
+                    <Setter Property="CornerRadius" Value="7"/>
+                </Style>
+            </Style.Resources>
+        </Style>
+        <Style TargetType="ListBox">
+            <Style.Resources>
+                <Style TargetType="Border">
+                    <Setter Property="CornerRadius" Value="7"/>
+                </Style>
+            </Style.Resources>
+        </Style>
+    </Window.Resources>
+    <Grid Background="#FFEEEEEE">
+        <Button x:Name="retour" Content="Retour" HorizontalAlignment="Left" VerticalAlignment="Top" Width="75" Margin="10,10,0,0" Height="23" Click="retour_Click" TabIndex="6" FontFamily="Global Sans Serif" Cursor="Hand">
+            <Button.Effect>
+                <DropShadowEffect Color="#FFB9B9B9" Direction="-90"/>
+            </Button.Effect>
+        </Button>
+        <Button x:Name="scan_modif" Content="Scanner" HorizontalAlignment="Left" VerticalAlignment="Top" Width="75" Margin="376,173,0,0" Height="24" Click="scan_Click" TabIndex="1" FontFamily="Global Sans Serif" Cursor="Hand">
+            <Button.Effect>
+                <DropShadowEffect Color="#FFB9B9B9" Direction="-90"/>
+            </Button.Effect>
+        </Button>
+        <Button x:Name="enregistrer" Content="Modifier" HorizontalAlignment="Left" VerticalAlignment="Top" Width="96" Margin="679,366,0,0" Height="39" Click="enregistrer_Click" TabIndex="5" FontFamily="Global Sans Serif" Cursor="Hand">
+            <Button.Effect>
+                <DropShadowEffect Color="#FFB9B9B9" Direction="-90"/>
+            </Button.Effect>
+        </Button>
+        <TextBox x:Name="TextBoxTag" HorizontalAlignment="Left" Height="20" TextWrapping="Wrap" VerticalAlignment="Top" Width="202" Margin="376,136,0,0" TabIndex="151515" IsTabStop="False">
+            <TextBox.Effect>
+                <DropShadowEffect Color="#FFB9B9B9"/>
+            </TextBox.Effect>
+        </TextBox>
+        <TextBox x:Name="TextBoxNom" HorizontalAlignment="Left" Height="20" TextWrapping="Wrap" VerticalAlignment="Top" Width="232" Margin="69,86,0,0" TabIndex="2">
+            <TextBox.Effect>
+                <DropShadowEffect Color="#FFB9B9B9"/>
+            </TextBox.Effect>
+        </TextBox>
+        <TextBox x:Name="TextBoxDescription" HorizontalAlignment="Left" Height="109" TextWrapping="Wrap" VerticalAlignment="Top" Width="248" Margin="69,136,0,0" TabIndex="3">
+            <TextBox.Effect>
+                <DropShadowEffect Color="#FFB9B9B9"/>
+            </TextBox.Effect>
+        </TextBox>
+        <TextBox x:Name="TextBoxEtat" HorizontalAlignment="Left" Height="109" TextWrapping="Wrap" VerticalAlignment="Top" Width="248" Margin="69,288,0,0" TabIndex="4">
+            <TextBox.Effect>
+                <DropShadowEffect Color="#FFB9B9B9"/>
+            </TextBox.Effect>
+        </TextBox>
+        <Label Content="Description d'état :" HorizontalAlignment="Left" VerticalAlignment="Top" Margin="69,257,0,0" FontFamily="Global Sans Serif"/>
+        <Label Content="Description : " HorizontalAlignment="Left" VerticalAlignment="Top" Margin="69,110,0,0" FontFamily="Global Sans Serif"/>
+        <Label Content="Tag RFID :" HorizontalAlignment="Left" VerticalAlignment="Top" Margin="376,110,0,0" FontFamily="Global Sans Serif"/>
+        <Label Content="Nom de l'objet : " HorizontalAlignment="Left" VerticalAlignment="Top" Margin="69,62,0,0" FontFamily="Global Sans Serif"/>
+        <Image HorizontalAlignment="Left" Height="86" Margin="602,0,0,0" VerticalAlignment="Top" Width="192" Source="images/LOGO.png"/>
+        <TextBox x:Name="TextBoxLien" HorizontalAlignment="Left" Height="20" TextWrapping="Wrap" VerticalAlignment="Top" Width="231" Margin="376,281,0,0">
+            <TextBox.Effect>
+                <DropShadowEffect Color="#FFB9B9B9"/>
+            </TextBox.Effect>
+        </TextBox>
+        <Label Content="Photo:" HorizontalAlignment="Left" Height="24" Margin="376,257,0,0" VerticalAlignment="Top" Width="53" FontFamily="Global Sans Serif"/>
+
+    </Grid>
+</Window>
